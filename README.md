@@ -1,5 +1,5 @@
 # 💫 About Me:
-## 👨‍💻 About Me :<br><br>🔭 I’m currently working on  <br>- Movie Recommendation System  <br>- DSA practice on LeetCode (C++)  <br><br>👯 I’m looking to collaborate on  <br>- Machine Learning projects  <br>- Open-source beginner-friendly projects  <br><br>🤝 I’m looking for help with  <br>- Advanced DSA  <br>- System Design  <br><br>🌱 I’m currently learning  <br>- Data Structures & Algorithms  <br>- Machine Learning  <br>- Python for Data Science  <br><br>💬 Ask me about  <br>- C++  <br>- Basic ML models  <br>- Pandas & Data Cleaning  <br><br>⚡ Fun fact  <br>- I love solving coding problems daily 🚀
+## 👨‍💻 About Me :<br><br>🔭 I’m currently working on  <br>- Building projects <br>- DSA practice on LeetCode (C++)  <br><br>👯 I’m looking to collaborate on  <br>- Machine Learning projects  <br>- Open-source beginner-friendly projects  <br><br>🤝 I’m looking for help with  <br>- Advanced DSA  <br>- System Design  <br><br>🌱 I’m currently learning  <br>- Data Structures & Algorithms  <br>- Machine Learning  <br>- Python for Data Science  <br><br>💬 Ask me about  <br>- C++  <br>- Basic ML models  <br>- Pandas & Data Cleaning  <br><br>⚡ Fun fact  <br>- I love solving coding problems daily 🚀
 
 
 ## 🌐 Socials:
