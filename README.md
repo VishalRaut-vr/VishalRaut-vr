@@ -2,9 +2,9 @@
 
 # Hi, I'm Vishal Raut 👋
 
-### Data Analyst · Python & ML Developer · Full-Stack Builder
+### Data Analyst · Machine Learning · NLP · Cloud
 
-*Turning messy data into clear decisions — from predictive models to AI-powered financial platforms.*
+*I turn raw data into decisions — from predictive models with 74% accuracy to FinBERT-powered financial intelligence built on a cloud-ready stack.*
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/vishal-raut)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:rautv6491@gmail.com)
@@ -16,25 +16,26 @@
 
 ## 🚀 About Me
 
-B.Tech Computer Science student at **Ramdeobaba University, Nagpur** (CGPA 9.0/10, 2024–2028), focused on **data analytics, machine learning, and full-stack development**. I learn by building, and I care about turning analysis into something people can actually use.
+B.Tech Computer Science student at **Ramdeobaba University, Nagpur** (CGPA 9.0/10, 2024–2028) specializing in **data analytics, machine learning, and NLP**. I build end-to-end systems: collecting and cleaning data, training predictive models, and presenting insights through dashboards that decision-makers can act on. Certified through the **Google Cloud Career Launchpad** and **AWS Cloud Technical Essentials**, and a **Smart India Hackathon 2025 runner-up**.
 
 | | |
 |---|---|
-| 🔭 **Currently working on** | AI-powered FinTech analytics, machine learning models, and DSA practice on LeetCode (C++) |
-| 🌱 **Currently learning** | Advanced Machine Learning, System Design, Advanced DSA |
+| 🔭 **Currently working on** | NLP-powered FinTech analytics (FinBERT), machine learning models, and daily DSA practice on LeetCode (C++) |
+| 🌱 **Currently learning** | Advanced Machine Learning and NLP, Google Cloud, System Design, Advanced DSA |
 | 🤝 **Open to collaborate on** | Machine learning projects and beginner-friendly open-source |
-| 💬 **Ask me about** | Python for data science, Pandas and data cleaning, basic ML models, C++ |
+| 💬 **Ask me about** | Python for data science, Pandas and data cleaning, FinBERT sentiment analysis, SQL and Power BI dashboards, C++ |
 | ⚡ **Fun fact** | I love solving coding problems every day 🚀 |
 
 ---
 
 ## 🏆 Highlights
 
-- 🥈 **Runner-up**, Smart India Hackathon (SIH) 2025
-- 🏁 **Participant**, Central India Hackathon (CIH) 2025
-- 📈 Built ML models that predict company **EBITDA with 74% accuracy**
-- 🧠 Built an **NLP sentiment pipeline** (FinBERT) for financial news
-- ☁️ Google Cloud Career Launchpad · AWS Cloud Technical Essentials · Deloitte Data Analytics Job Simulation
+- 🥈 **Runner-up, Smart India Hackathon (SIH) 2025**, built a working solution in a team under a national deadline
+- 📈 **74% EBITDA prediction accuracy** with XGBoost and Random Forest models on company financial data
+- 🧠 **FinBERT NLP pipeline** that classifies financial news sentiment (Positive, Negative, Neutral) and feeds it into live dashboards
+- ☁️ **Google Cloud Career Launchpad** program and **AWS Cloud Technical Essentials**, with cloud fundamentals applied to my projects
+- 📊 **Deloitte Data Analytics Job Simulation**, applied SQL and Tableau for analysis and reporting
+- 🏁 **Participant, Central India Hackathon (CIH) 2025**
 
 ---
 
@@ -42,8 +43,8 @@ B.Tech Computer Science student at **Ramdeobaba University, Nagpur** (CGPA 9.0/1
 
 | Project | What it does | Tech stack |
 |---|---|---|
-| **[VHAGAR](https://github.com/VishalRaut-vr/VHAGAR)** — AI-Powered Financial Intelligence Platform | Full-stack FinTech platform combining stock market data, financial news, interactive dashboards, and watchlists. Classifies news sentiment (Positive, Negative, Neutral) with FinBERT and adds AI-powered research with the Gemini API. | React, TypeScript, Node.js, Express, FastAPI, MongoDB, FinBERT, Gemini API |
-| **[Phoenix Portfolio](https://github.com/VishalRaut-vr/Pheonix)** — Financial Distress & Turnaround Intelligence | Predicts company EBITDA with **74% accuracy** using XGBoost and Random Forest, and simulates business expansion across US and UK markets with interactive dashboards. | Python, Pandas, NumPy, XGBoost, Scikit-learn, Streamlit, Plotly |
+| **[VHAGAR](https://github.com/VishalRaut-vr/VHAGAR)** — AI-Powered Financial Intelligence Platform | Turns raw financial news into measurable market sentiment: **FinBERT (NLP)**, served through a Python FastAPI service, classifies news as Positive, Negative, or Neutral. Combines live stock data, interactive dashboards, watchlists, and **Gemini API** research in one full-stack platform. | React, TypeScript, Node.js, Express, FastAPI, MongoDB, FinBERT, Gemini API |
+| **[Phoenix Portfolio](https://github.com/VishalRaut-vr/Pheonix)** — Financial Distress & Turnaround Intelligence | Predicts company EBITDA with **74% accuracy** using XGBoost and Random Forest, and models business expansion scenarios across US and UK markets with interactive dashboards. | Python, Pandas, NumPy, XGBoost, Scikit-learn, Streamlit, Plotly |
 | **[GyaanSetu](https://github.com/GyaanSetu-AvabodhFoundation/GyaanSetu-Portal)** — Content & Knowledge Platform | Brings content from WordPress into Google Sheets through REST API integration and automates recurring data-collection workflows. | WordPress REST API, Google Sheets API, Google Apps Script |
 
 ---
@@ -72,7 +73,19 @@ B.Tech Computer Science student at **Ramdeobaba University, Nagpur** (CGPA 9.0/1
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
 
-**Backend, Full-Stack & Cloud**
+**NLP & Generative AI**
+
+![FinBERT](https://img.shields.io/badge/FinBERT-NLP-6A1B9A?style=for-the-badge&logo=huggingface&logoColor=white)
+![Sentiment Analysis](https://img.shields.io/badge/Sentiment_Analysis-NLP-8E24AA?style=for-the-badge)
+![Gemini](https://img.shields.io/badge/Gemini_API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+
+**Cloud**
+
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**Backend & Full-Stack**
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
@@ -81,9 +94,6 @@ B.Tech Computer Science student at **Ramdeobaba University, Nagpur** (CGPA 9.0/1
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=googlecloud&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 
@@ -111,7 +121,7 @@ B.Tech Computer Science student at **Ramdeobaba University, Nagpur** (CGPA 9.0/1
 
 ### 📬 Let's connect
 
-I'm open to **data analyst, Python, and ML internships**. Reach me on [LinkedIn](https://linkedin.com/in/vishal-raut) or at **rautv6491@gmail.com**.
+I'm open to **data analyst, Python, ML, and NLP internships**. Reach me on [LinkedIn](https://linkedin.com/in/vishal-raut) or at **rautv6491@gmail.com**.
 
 ⭐ *If you like my projects, drop a star on the repos!*
 
